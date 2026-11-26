@@ -35,7 +35,7 @@ resource "kubernetes_manifest" "elasticsearch-primary" {
     }
 
     spec = {
-      version = "8.19.23"
+      version = "9.5.7"
       nodeSets = [
         {
           name  = "primary"
@@ -108,7 +108,7 @@ resource "kubernetes_manifest" "kibana-primary" {
     }
 
     spec = {
-      version = "8.19.23"
+      version = "9.5.7"
       count = 1
       elasticsearchRef = {
         name = "primary"

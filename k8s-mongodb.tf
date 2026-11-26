@@ -58,7 +58,7 @@ resource "kubernetes_manifest" "mongodb-database-crd" {
     spec = {
       members = 1
       type    = "ReplicaSet"
-      version = "9.0.4"
+      version = "9.0.8"
 
       security = {
         authentication = {
