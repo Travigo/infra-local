@@ -52,11 +52,11 @@ resource "kubernetes_manifest" "elasticsearch-primary" {
                   name = "elasticsearch"
                   resources = {
                     requests = {
-                      memory = "1Gi"
+                      memory = "2Gi"
                       cpu    = "0.2"
                     },
                     limits = {
-                      memory = "1Gi"
+                      memory = "2Gi"
                       cpu    = "1"
                     }
                   }
