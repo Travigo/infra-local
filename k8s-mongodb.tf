@@ -125,8 +125,8 @@ resource "kubernetes_manifest" "mongodb-database-crd" {
                   name = "mongod"
                   resources = {
                     limits = {
-                      cpu    = "8"
-                      memory = "48Gi"
+                      cpu    = "10"
+                      memory = "40Gi"
                     }
                     requests = {
                       cpu    = "1"
