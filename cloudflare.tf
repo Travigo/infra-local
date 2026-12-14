@@ -51,3 +51,10 @@ resource "cloudflare_record" "kibana" {
   type    = "CNAME"
   proxied = true
 }
+resource "cloudflare_record" "mcp" {
+  zone_id = local.cloudflare_zone_id
+  name    = "mcp.${var.cloudflare_root_domain}"
+  content = "${cloudflare_zero_trust_tunnel_cloudflared.local_tunnel.id}.cfargotunnel.com"
+  type    = "CNAME"
+  proxied = true
+}
